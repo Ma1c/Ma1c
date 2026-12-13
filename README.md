@@ -28,6 +28,6 @@ I focus on zero-trust backend architectures, applied cryptography, local LLM/CV 
 ### Connect
 
 - **GitHub:** [github.com/Ma1c](https://github.com/Ma1c)
-- **Email:** [retir1603@gmail.com]
+- **Email:** retir1603@gmail.com
 - **LinkedIn:** [linkedin](https://www.linkedin.com/in/platon-cherkasov-8a74b5436/)
-- **Telegram:** [https://t.me/gymyu]
+- **Telegram:** https://t.me/gymyu
